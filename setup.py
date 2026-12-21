@@ -28,7 +28,7 @@ requires = [
     # Caching
     "requests-cache>=0.8.0,<2",
     # Output
-    "tabulate>=0.8.5,<0.10",
+    "tabulate>=0.8.5,<0.11",
     "colored>=1.4.3,<3",
     "Pygments>=2.15.1,<3",
     "PyYAML>=5,<7",
