@@ -37,7 +37,7 @@ requires = [
 extras = {
     "test": [
         "pytest<10",
-        "pytest-cov<7",
+        "pytest-cov<8",
         "lovely-pytest-docker>=1,<2",
         "grafanalib==0.7.1",
     ]
