@@ -1,7 +1,7 @@
 # -----
 # Build
 # -----
-FROM python:3.13-slim-bookworm AS build
+FROM python:3.15-slim-bookworm AS build
 
 # For more verbose output, use:
 # export BUILDKIT_PROGRESS=plain
@@ -40,7 +40,7 @@ RUN chmod +x /tmp/jq
 # ------------
 # Distribution
 # ------------
-FROM python:3.13-slim-bookworm
+FROM python:3.15-slim-bookworm
 COPY --from=build /app /opt/grafana-wtf
 COPY --from=build /tmp/jq /usr/local/bin/jq
 RUN ln -s /opt/grafana-wtf/bin/grafana-wtf /usr/local/bin/
