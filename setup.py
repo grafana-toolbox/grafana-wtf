@@ -18,7 +18,7 @@ requires = [
     "importlib-metadata; python_version<'3.8'",
     "munch>=2.5.0,<5",
     "tqdm>=4.60.0,<5",
-    "verlib2>=0.3.1,<0.4",
+    "verlib2>=0.3.1,<26.3",
     # Filtering
     f"pandas<3.2; {no_linux_on_arm}",
     f"duckdb<2.1; {no_linux_on_arm}",
